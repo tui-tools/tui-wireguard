@@ -3,8 +3,8 @@ module github.com/tui-tools/tui-wireguard
 go 1.27.4
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/tui-tools/tui-kit v0.5.0
 )
 
